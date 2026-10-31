@@ -1,8 +1,8 @@
 cask 'marmaduke-chromium-ungoogled' do
-  version '150.7871.256'
-  sha256 'f90cc951d4f87d362a4f012195b582a06879a7bee2001854bfbe0f33f5b69a5b'
+  version '156.8078.84'
+  sha256 '65489e5ccee3c3b6e78bc77007aae38a0a56f14a9f766f5e99779f8a343eaac9'
 
-  url 'https://github.com/macchrome/macstable/releases/download/v150.7871.256-M150.0.7871.256-r1639810-macOS/Chromium.app.ungoogled-150.0.7871.256.tar.xz'
+  url 'https://github.com/macchrome/macstable/releases/download/v156.8078.84-M156.0.8078.84-r1706539-macOS/Chromium.app.ungoogled-156.0.8078.84.tar.xz'
   name 'Chromium'
   homepage 'https://github.com/macchrome/macstable/releases'
 
